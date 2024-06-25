@@ -1,0 +1,1 @@
+If you use [[pagename]], I think you can build out pages, maybe one for each summary?
