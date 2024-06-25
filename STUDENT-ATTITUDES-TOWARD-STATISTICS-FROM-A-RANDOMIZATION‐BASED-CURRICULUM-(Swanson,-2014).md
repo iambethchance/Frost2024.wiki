@@ -1,0 +1,3 @@
+There were significant changes in affect, cognitive competence, value, difficulty, interest, and effort from pre/post class attitudes with a simulation-based curricula. There were no significant changes from comparing the simulation-based sample to a national sample using traditional-based curricula. However, there were some still improvements in attitude: “There was more improvement in students about cognitive competence in the randomization sample, more increase in students’ perceptions of the difficulty of statistics in the randomization sample, more decrease in anticipated effort, less decrease in student interest and less decrease in perceived value of statistics in the randomization sample”.
+
+https://iase-web.org/icots/9/proceedings/pdfs/ICOTS9_1F1_SWANSON.pdf
