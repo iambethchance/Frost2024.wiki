@@ -1,0 +1,3 @@
+After taking a statistics class, students’ understanding of statistics became more complex. Initially, students perceived statistics as useful but equated it to mathematics. It seems useful for instructors to realize that many students in an introductory statistics class mainly have experience in math, and would thus categorize statistics as “math”.
+
+https://iase-web.org/documents/SERJ/SERJ11(2)_Bond.pdf?1402525003
