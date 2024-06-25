@@ -1,0 +1,3 @@
+This paper summarizes and analyses many existing papers discussing the teaching and learning of college-level introductory statistics courses. These papers are split into four categories: 1) studies that identify common student misconceptions and errors, 2) studies that focus on student learning (course outcomes), 3) studies that assess student attitudes, and 4) studies related to teaching college-level statistics.
+
+https://www.tandfonline.com/doi/full/10.1080/10691898.2008.11889566
