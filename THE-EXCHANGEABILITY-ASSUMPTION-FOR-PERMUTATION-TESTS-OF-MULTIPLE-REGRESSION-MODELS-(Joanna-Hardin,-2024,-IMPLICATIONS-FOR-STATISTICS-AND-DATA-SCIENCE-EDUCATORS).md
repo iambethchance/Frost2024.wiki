@@ -1,0 +1,4 @@
+link: https://github.com/user-attachments/files/15935134/2406.07756v1.pdf 
+
+Summary: Permutation tests are a useful simulation-based alternative to for multiple linear regression when normality conditions and exchangeability are violated, as they do well at controlling Type I errors.  (Exchangeability definition: “Data are exchangeable under the null hypothesis if the joint distribution from which the data came is the same before permutation as after permutation when the null hypothesis is true“).
+Thus, permutation tests help students tackle more complicated data settings, giving them a more realistic perspective of “real-world” data where not all the assumptions are met. It can help students understand nonparametric methods better. They also help students understand exchangeability and Type I errors. Permutation tests will also have students make the choice of what to permute (e.g. the response variable, which of the explanatory variables, or residuals). 
